@@ -2,7 +2,7 @@
 """生成 A4 双面速查卡：PDF 打印稿 + PPTX 可编辑源文件 + PNG 预览图。
 
 用法：python generate.py
-输出（dist/）：IT-Ops-Quick-Reference-Card.pdf / .pptx / preview-front.png / preview-back.png
+输出（artifacts/）：IT-Ops-Quick-Reference-Card.pdf / .pptx / preview-front.png / preview-back.png
 内容全部来自 content.py；渲染不含随机量，重复运行产出字节一致。
 PPTX 采用按字宽估算的排版引擎，版面超界时直接报错，避免静默溢出。
 """
@@ -30,7 +30,7 @@ from reportlab.platypus import (BaseDocTemplate, Frame, PageBreak, PageTemplate,
 import content as C
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DIST = os.path.join(HERE, "dist")
+DIST = os.path.join(HERE, "artifacts")
 
 BODY_PT = 9.0          # 正文基准字号（AC4：不小于 9pt）
 NAVY = HexColor("#1B3A5C")

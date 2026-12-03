@@ -9,7 +9,7 @@ import re
 import pymupdf
 
 SRC_DIR = os.path.dirname(os.path.abspath(__file__))
-DIST = os.path.join(SRC_DIR, "dist")
+DIST = os.path.join(SRC_DIR, "artifacts")
 PDF = os.path.join(DIST, "IT-Ops-Quick-Reference-Card.pdf")
 PPTX = os.path.join(DIST, "IT-Ops-Quick-Reference-Card.pptx")
 

@@ -7,10 +7,10 @@
 
 | 文件 | 说明 | 规模 |
 | --- | --- | --- |
-| `dist/IT-Ops-Quick-Reference-Card.pdf` | 交付打印稿，A4 双面共 2 页，中文字体内嵌 | 2 页 / 约 336 KB |
-| `dist/IT-Ops-Quick-Reference-Card.pptx` | 可编辑源文件，A4 竖版 2 页幻灯片，正文 9pt | 2 页 / 约 37 KB |
-| `dist/preview-front.png` | 正面 110dpi 预览图，用于快速核对版面 | 910×1287 |
-| `dist/preview-back.png` | 背面 110dpi 预览图 | 910×1287 |
+| `artifacts/IT-Ops-Quick-Reference-Card.pdf` | 交付打印稿，A4 双面共 2 页，中文字体内嵌 | 2 页 / 约 336 KB |
+| `artifacts/IT-Ops-Quick-Reference-Card.pptx` | 可编辑源文件，A4 竖版 2 页幻灯片，正文 9pt | 2 页 / 约 37 KB |
+| `artifacts/preview-front.png` | 正面 110dpi 预览图，用于快速核对版面 | 910×1287 |
+| `artifacts/preview-back.png` | 背面 110dpi 预览图 | 910×1287 |
 
 ## 环境
 
@@ -41,7 +41,7 @@ repo/
 ├─ scripts/verify.py          AC 断言，逐条打印 PASS/FAIL
 ├─ tests/test_card.py         pytest 用例（内容模型 + 渲染结果 + 生成确定性）
 ├─ requirements.txt
-└─ dist/                      产物：PDF、PPTX、两张预览图
+└─ artifacts/                      产物：PDF、PPTX、两张预览图
 `
 
 ## 编号体系
